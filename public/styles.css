@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background:#f1f5f9; color:#222; }
+.container { max-width:760px; margin:30px auto; background:white; padding:24px; border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,0.08); position:relative; }
+h1 { margin-top:0; font-size:28px; }
+.form-row { margin:14px 0; }
+label { display:block; font-weight:700; margin-bottom:6px; }
+input, select { width:100%; padding:10px 12px; border:1px solid #ddd; border-radius:6px; font-size:15px; }
+button { margin-top:12px; padding:10px 16px; border:none; background:#0b74de; color:white; border-radius:8px; cursor:pointer; font-weight:700; }
+.result { margin-top:18px; padding:20px; background:rgba(255,255,255,0.9); border:1px solid #eee; border-radius:8px; position:relative; min-height:120px; overflow:hidden; }
+#bgimg { /* no scaling, placed as-is */ max-width:none; }
+.table { width:100%; border-collapse:collapse; margin-top:12px; }
+.table th, .table td { text-align:left; padding:8px 10px; border-bottom:1px solid #efefef; }
+.success { color:#0b7a22; font-weight:700; font-size:18px; }
+.error { color:#b00020; font-weight:700; }
+.calc-step { margin-top:10px; padding:10px; background:#fcfcfd; border-radius:6px; border:1px dashed #eee; color:#333; }
+.small { font-size:13px; color:#666; }
